@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=./symptoms.schema.json
+#
+# Anxiety and sleep
+#
+# Copy this file to config/symptoms.yaml and change what you like.
+# See "Choose what to track" in README.md.
+
+symptom-groups:
+  - name: Anxiety
+    short-name: ANX
+    symptoms:
+      - Nervousness or tension
+      - Worry that is hard to control
+      - Restlessness
+      - Physical symptoms
+      - Panic
+      - Avoiding situations
+
+  - name: Sleep
+    short-name: SLP
+    symptoms:
+      - Trouble falling asleep
+      - Waking during the night
+      - Waking too early
+      - Tired during the day
+
+  - name: Side effects
+    short-name: SIDE
+    symptoms:
+      - Nausea
+      - Headache
+      - Drowsiness
+      - Dizziness
+      - Dry mouth
+      - Sweating
+      - Tremor
+      - Weight change
+      - Sexual side effects
+
+  - name: Other
+    short-name: OTH

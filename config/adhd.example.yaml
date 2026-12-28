@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=./symptoms.schema.json
+#
+# ADHD
+#
+# Copy this file to config/symptoms.yaml and change what you like.
+# See "Choose what to track" in README.md.
+
+symptom-groups:
+  - name: Attention
+    short-name: ATT
+    symptoms:
+      - Trouble concentrating
+      - Easily distracted
+      - Forgetfulness
+      - Trouble getting started
+      - Trouble finishing tasks
+
+  - name: Hyperactivity
+    short-name: HYP
+    symptoms:
+      - Restlessness
+      - Impulsive decisions
+      - Interrupting others
+      - Trouble relaxing
+
+  - name: Side effects
+    short-name: SIDE
+    symptoms:
+      - Nausea
+      - Headache
+      - Drowsiness
+      - Dizziness
+      - Dry mouth
+      - Sweating
+      - Tremor
+      - Weight change
+      - Sexual side effects
+
+  - name: Other
+    short-name: OTH

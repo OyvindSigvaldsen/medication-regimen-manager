@@ -1,0 +1,13 @@
+symptom-groups:
+  - name: Depression
+    short-name: DEP
+    symptoms:
+      - Low mood
+      - Loss of interest or pleasure
+      - Low energy
+  - name: Anxiety
+    short-name: ANX
+    symptoms:
+      - Panic
+  - name: Other
+    short-name: OTH

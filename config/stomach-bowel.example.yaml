@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=./symptoms.schema.json
+#
+# Stomach and bowel problems
+#
+# Copy this file to config/symptoms.yaml and change what you like.
+# See "Choose what to track" in README.md.
+
+symptom-groups:
+  - name: Bowel
+    short-name: BWL
+    symptoms:
+      - Stomach pain
+      - Bloating
+      - Diarrhoea
+      - Constipation
+      - Urgent need for the toilet
+
+  - name: Upper stomach
+    short-name: STO
+    symptoms:
+      - Heartburn
+      - Nausea
+      - Feeling full too quickly
+      - Loss of appetite
+
+  - name: Side effects
+    short-name: SIDE
+    symptoms:
+      - Headache
+      - Dizziness
+      - Dry mouth
+      - Tiredness
+
+  - name: Other
+    short-name: OTH

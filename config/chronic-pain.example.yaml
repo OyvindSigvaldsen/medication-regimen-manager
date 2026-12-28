@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=./symptoms.schema.json
+#
+# Long-term pain
+#
+# Copy this file to config/symptoms.yaml and change what you like.
+# See "Choose what to track" in README.md.
+
+symptom-groups:
+  - name: Pain
+    short-name: PAIN
+    symptoms:
+      - Pain at rest
+      - Pain when moving
+      - Pain at night
+      - Stiffness
+      - Tenderness
+
+  - name: Daily life
+    short-name: LIFE
+    symptoms:
+      - Poor sleep
+      - Tiredness
+      - Low mood
+      - Trouble with everyday tasks
+
+  - name: Side effects
+    short-name: SIDE
+    symptoms:
+      - Constipation
+      - Nausea
+      - Drowsiness
+      - Dizziness
+      - Upset stomach
+
+  - name: Other
+    short-name: OTH

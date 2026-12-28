@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=./symptoms.schema.json
+#
+# Migraine
+#
+# Copy this file to config/symptoms.yaml and change what you like.
+# See "Choose what to track" in README.md.
+
+symptom-groups:
+  - name: Migraine
+    short-name: MIG
+    symptoms:
+      - Headache
+      - Visual disturbances
+      - Sensitivity to light
+      - Sensitivity to sound
+      - Nausea or vomiting
+      - Neck pain
+
+  - name: Between attacks
+    short-name: BTW
+    symptoms:
+      - Tiredness
+      - Trouble concentrating
+      - Worry about the next attack
+
+  - name: Side effects
+    short-name: SIDE
+    symptoms:
+      - Drowsiness
+      - Dizziness
+      - Dry mouth
+      - Tingling
+      - Weight change
+
+  - name: Other
+    short-name: OTH

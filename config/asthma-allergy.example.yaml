@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=./symptoms.schema.json
+#
+# Asthma and allergy
+#
+# Copy this file to config/symptoms.yaml and change what you like.
+# See "Choose what to track" in README.md.
+
+symptom-groups:
+  - name: Asthma
+    short-name: ASTH
+    symptoms:
+      - Wheezing
+      - Shortness of breath
+      - Chest tightness
+      - Cough
+      - Waking at night from symptoms
+      - Symptoms during exercise
+
+  - name: Allergy
+    short-name: ALL
+    symptoms:
+      - Runny nose
+      - Blocked nose
+      - Sneezing
+      - Itchy or watery eyes
+      - Itchy skin
+
+  - name: Side effects
+    short-name: SIDE
+    symptoms:
+      - Shakiness
+      - Fast heartbeat
+      - Hoarse voice
+      - Sore mouth or throat
+      - Drowsiness
+
+  - name: Other
+    short-name: OTH

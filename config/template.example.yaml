@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=./symptoms.schema.json
+#
+# Empty template
+#
+# Copy this file to config/symptoms.yaml and change what you like.
+# See "Choose what to track" in README.md.
+
+symptom-groups:
+  - name: Name of the condition
+    short-name: ABC
+    symptoms:
+      - First symptom
+      - Second symptom
+
+  - name: Side effects
+    short-name: SIDE
+    symptoms:
+      - First side effect
+
+  - name: Other
+    short-name: OTH

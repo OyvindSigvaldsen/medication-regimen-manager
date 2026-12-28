@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Symptom config",
+  "description": "The symptom groups that can be tracked, in the order they are shown.",
+  "type": "object",
+  "required": ["symptom-groups"],
+  "additionalProperties": false,
+  "properties": {
+    "symptom-groups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "short-name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "description": "Shown as the heading of the group.",
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "short-name": {
+            "description": "Shown on the timeline. Identifies the group, so keep it once it is in use.",
+            "type": "string",
+            "pattern": "\\S",
+            "maxLength": 5
+          },
+          "symptoms": {
+            "description": "Name something unwanted, because worsening always means more of it. Leave out for a group with only your own symptoms.",
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "\\S" }
+          }
+        }
+      }
+    }
+  }
+}
